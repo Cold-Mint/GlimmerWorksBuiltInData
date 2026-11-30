@@ -1,0 +1,3 @@
+#@set(tileLayerType, 1)
+#@set(resourceId,void_wall)
+#@insert(template:@self:templates/void)

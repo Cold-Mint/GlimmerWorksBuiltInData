@@ -1,0 +1,3 @@
+#@set(tileLayerType, 4)
+#@set(resourceId,void_decoration)
+#@insert(template:@self:templates/void)

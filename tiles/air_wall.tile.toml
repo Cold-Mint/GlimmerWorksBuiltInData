@@ -1,0 +1,3 @@
+#@set(tileLayerType, 1)
+#@set(resourceId,air_wall)
+#@insert(template:@self:templates/air)

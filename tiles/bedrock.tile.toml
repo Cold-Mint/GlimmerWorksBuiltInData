@@ -1,0 +1,11 @@
+resource_id = "bedrock"
+
+[display_name]
+target_pack_id = "@self"
+resource_id = "bedrock"
+resource_type = "strings"
+
+[[material_list]]
+target_pack_id = "@self"
+resource_id = "bedrock"
+resource_type = "material"

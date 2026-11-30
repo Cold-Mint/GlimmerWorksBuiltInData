@@ -1,0 +1,6 @@
+resource_id = "{resourceId}"
+tile_layer_type = {tileLayerType}
+[display_name]
+target_pack_id = "@self"
+resource_id = "void"
+resource_type = "strings"

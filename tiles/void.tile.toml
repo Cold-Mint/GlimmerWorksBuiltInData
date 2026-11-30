@@ -1,0 +1,3 @@
+#@set(tileLayerType, 8)
+#@set(resourceId,void)
+#@insert(template:@self:templates/void)
