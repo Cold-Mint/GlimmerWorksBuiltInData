@@ -1,6 +1,6 @@
-resource_id = "{_resourceName}"
+resource_id = "{@resourceName}"
 tile_layer_type = {tileLayerType}
 [display_name]
-target_pack_id = "{_packId}"
+target_pack_id = "{@packId}"
 resource_id = "void"
 resource_type = "strings"
