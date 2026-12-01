@@ -1,3 +1,2 @@
 #@set(tileLayerType, 4)
-#@set(resourceId,air_decoration)
 #@insert(template:@self:templates/air)
