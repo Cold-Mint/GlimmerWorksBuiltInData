@@ -1,0 +1,11 @@
+[[string]]
+resource_id = "air"
+value = "Air"
+
+[[string]]
+resource_id = "void"
+value = "Void"
+
+[[string]]
+resource_id = "bedrock"
+value = "Bedrock"

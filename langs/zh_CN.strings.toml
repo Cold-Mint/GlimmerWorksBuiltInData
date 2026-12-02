@@ -1,0 +1,11 @@
+[[string]]
+resource_id = "air"
+value = "空气"
+
+[[string]]
+resource_id = "void"
+value = "虚空"
+
+[[string]]
+resource_id = "bedrock"
+value = "基岩"
