@@ -1,5 +1,6 @@
 resource_id = "{@resourceName}"
 tile_layer_type = {tileLayerType}
+collision_mask = 0
 [display_name]
 target_pack_id = "{@packId}"
 resource_id = "air"
