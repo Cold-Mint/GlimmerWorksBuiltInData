@@ -1,5 +1,6 @@
 tile_layer_type = 8
 collision_mask = 15
+hardness = 0
 
 [display_name]
 target_pack_id = "{@packId}"
